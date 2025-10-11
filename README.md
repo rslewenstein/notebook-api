@@ -1,3 +1,39 @@
-# README
+# Notebook-api 
 
+Project used to study about Ruby on Rails and other technologies.
+
+## Gems used:
 - faker (https://github.com/faker-ruby/faker)
+
+## Some commands:
+- Create API project in Rails:
+```
+rails new PROJECT-NAME --api
+```
+
+- Create scaffold:
+```
+rails g scaffold Contact name:string email:string birthdate:date
+```
+
+- Create migration:
+```
+rails db:migrate
+```
+
+- Creating a task:
+```
+rails g task TASK_NAME TYPE_TASK
+rails g task dev setup
+```
+
+- Listing tasks:
+```
+rails -T
+```
+
+- Running the task:
+```
+rails TASK_NAME:TYPE_TASK
+rails dev:setup
+```
