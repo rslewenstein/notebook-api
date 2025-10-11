@@ -1,0 +1,19 @@
+current directory: /home/lewenstein/Projects/Ruby/notebook-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.0/ext/debug
+/home/lewenstein/.rbenv/versions/3.3.9/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/lewenstein/Projects/Ruby/notebook-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-5012-gcjx5j sitelibdir\=./.gem.20251011-5012-gcjx5j clean
+
+current directory: /home/lewenstein/Projects/Ruby/notebook-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-5012-gcjx5j sitelibdir\=./.gem.20251011-5012-gcjx5j
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/lewenstein/Projects/Ruby/notebook-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-5012-gcjx5j sitelibdir\=./.gem.20251011-5012-gcjx5j install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251011-5012-gcjx5j/debug
+
+current directory: /home/lewenstein/Projects/Ruby/notebook-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-5012-gcjx5j sitelibdir\=./.gem.20251011-5012-gcjx5j clean
