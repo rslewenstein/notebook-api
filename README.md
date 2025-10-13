@@ -37,3 +37,8 @@ rails -T
 rails TASK_NAME:TYPE_TASK
 rails dev:setup
 ```
+
+- Adding migrations:
+```
+rails g migration add_kind_to_contact kind:references (references is a foreign key)
+```
