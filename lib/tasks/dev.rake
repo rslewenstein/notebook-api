@@ -12,16 +12,16 @@ namespace :dev do
     end
     puts "Contatos cadastrados com sucesso!"
 
-    # puts "Cadastrando os tipos de contato..."
+    puts "Cadastrando os tipos de contato..."
 
-    # kinds = %w[Amigo Comercial Conhecido]
+    kinds = %w[Amigo Comercial Conhecido]
 
-    # kinds.each do |kind|
-    #   Kind.create!(
-    #     description: kind
-    #   )
-    # end
+    kinds.each do |kind|
+      Kind.create!(
+        description: kind
+      )
+    end
 
-    # puts "Tipos de Contato cadastrados com sucesso!"
+    puts "Tipos de Contato cadastrados com sucesso!"
   end
 end
