@@ -1,7 +1,8 @@
 namespace :dev do
   desc "Configura o ambiente de desenvolvimento"
-  puts "Cadastrando..."
   task setup: :environment do
+    puts "Cadastrando os contatos..."
+
     100.times do |i|
       Contact.create!(
         name: Faker::Name.name,
@@ -9,6 +10,18 @@ namespace :dev do
         birthdate: Faker::Date.between(from: 18.years.ago, to: 65.years.ago)
       )
     end
-    puts "cadastro realizado!"
+    puts "Contatos cadastrados com sucesso!"
+
+    # puts "Cadastrando os tipos de contato..."
+
+    # kinds = %w[Amigo Comercial Conhecido]
+
+    # kinds.each do |kind|
+    #   Kind.create!(
+    #     description: kind
+    #   )
+    # end
+
+    # puts "Tipos de Contato cadastrados com sucesso!"
   end
 end
