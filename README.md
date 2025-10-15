@@ -4,6 +4,7 @@ Project used to study about Ruby on Rails and other technologies.
 
 ## Gems used:
 - faker (https://github.com/faker-ruby/faker)
+- rails-i18n (github.com/svenfuchs/rails-i18n)
 
 ## Some commands:
 - Create API project in Rails:
