@@ -6,7 +6,8 @@ POST http://localhost:3000/contacts HTTP/1.1
 content-type: application/json
 
 {
-    "name": "Papparazzi Rubronegro",
-    "email": "Wrubronegro@mengo.com",
-    "birthdate": "1991-05-05"
+    "name": "Lady Gaga",
+    "email": "ladygaga@mengo.com",
+    "birthdate": "1991-05-05",
+    "kind_id": 2
 }
