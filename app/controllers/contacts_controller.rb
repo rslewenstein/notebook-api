@@ -49,7 +49,7 @@ class ContactsController < ApplicationController
     def contact_params
       params.require(:contact).permit(
         :name, :email, :birthdate, :kind_id,
-        phones_attributes: ([ :id, :number ])
+        phones_attributes: ([ :id, :number, :_destroy ])
       )
     end
 end

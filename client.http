@@ -40,3 +40,23 @@ content-type: application/json
     ]
   }
 }
+
+###
+
+PATCH http://localhost:3000/contacts/1 HTTP/1.1
+content-type: application/json
+
+{
+  "contact": {
+    "name": "Stella da Veiga",
+    "email": "ophelia@reichert.example",
+    "birthdate": "28/12/1962",
+    "kind_id": 2,
+    "phones_attributes": [
+      { 
+        "id": "3", 
+        "_destroy": 1 
+      }
+    ]
+  }
+}
