@@ -1,6 +1,7 @@
 class Contact < ApplicationRecord
+  # Associations
   belongs_to :kind # , optional: true
-
+  has_many :phones
   # def birthdate_br
   #   I18n.localize(self.birthdate) unless self.birthdate.blank?
   # end
