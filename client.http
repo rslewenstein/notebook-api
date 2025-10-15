@@ -6,8 +6,14 @@ POST http://localhost:3000/contacts HTTP/1.1
 content-type: application/json
 
 {
-    "name": "Lady Gaga",
-    "email": "ladygaga@mengo.com",
+  "contact": {
+    "name": "Peter Pão",
+    "email": "peter@sininho.com",
     "birthdate": "1991-05-05",
-    "kind_id": 2
+    "kind_id": 3,
+    "phones_attributes": [
+      { "number": "327-097-2761" },
+      { "number": "111-000-1000" }
+    ]
+  }
 }
